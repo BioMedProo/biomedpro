@@ -9,14 +9,20 @@
     {
       "id": "wearables",
       "title": "Salud & Wearables",
-      "subtitle": "Monitorización cardiovascular, SpO2 y bioimpedancia",
+      "subtitle": "Monitorización cardiovascular, SpO2, sueño y bioimpedancia",
       "imageUrl": "https://placehold.co/600x400/0A192F/FFFFFF?text=Wearables+%26+Diagnostico"
     },
     {
       "id": "biomecanica",
-      "title": "Biomecánica & Estudio",
-      "subtitle": "Recuperación muscular, ergonomía y material de laboratorio",
-      "imageUrl": "https://placehold.co/600x400/0A192F/FFFFFF?text=Biomecanica+%26+Lab"
+      "title": "Biomecánica & Rehab",
+      "subtitle": "Recuperación muscular, ergonomía y rehabilitación",
+      "imageUrl": "https://placehold.co/600x400/0A192F/FFFFFF?text=Biomecanica+%26+Rehab"
+    },
+    {
+      "id": "estudio",
+      "title": "Setup & Estudio",
+      "subtitle": "Material de laboratorio, cálculo y apoyo técnico",
+      "imageUrl": "https://placehold.co/600x400/0A192F/FFFFFF?text=Setup+%26+Estudio"
     }
   ],
   "items": [
@@ -109,6 +115,39 @@
       "buyUrl": "https://www.amazon.es/s?k=bascula+bioimpedancia&tag=biomedpro-21"
     },
     {
+      "id": "bio-17",
+      "name": "Gafas de Bloqueo de Luz Azul (Ritmo Circadiano)",
+      "category": "wearables",
+      "tag": "Filtro 450 nm · Melatonina",
+      "brand": "Horus X / Cyxus",
+      "price": 24.90,
+      "techNote": "Filtran el espectro de luz azul de alta energía (400–455 nm) emitida por pantallas, evitando la supresión nocturna de melatonina y la fatiga ocular.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Gafas+Luz+Azul",
+      "buyUrl": "https://www.amazon.es/s?k=gafas+bloqueo+luz+azul+dormir&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-18",
+      "name": "Monitor Portátil de Calidad del Aire y CO2 (NDIR)",
+      "category": "wearables",
+      "tag": "Sensor Infrarrojo · Concentración",
+      "brand": "Aranet / Inkbird",
+      "price": 49.99,
+      "techNote": "Sensor infrarrojo no dispersivo (NDIR) que mide ppm de CO2 en tiempo real; niveles >1000 ppm en salas cerradas reducen el rendimiento cognitivo.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Monitor+CO2+NDIR",
+      "buyUrl": "https://www.amazon.es/s?k=monitor+calidad+aire+co2+ndir&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-20",
+      "name": "Antifaz de Sueño 3D Contorneado (Oscuridad 100%)",
+      "category": "wearables",
+      "tag": "Arquitectura del Sueño · REM",
+      "brand": "Manta / Mavogel",
+      "price": 13.99,
+      "techNote": "Diseño ergonómico sin presión sobre la córnea ni pestañas que bloquea el 100% de estímulos lumínicos para preservar las fases de sueño profundo.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Antifaz+Sueno+3D",
+      "buyUrl": "https://www.amazon.es/s?k=antifaz+dormir+3d+oscuridad+total&tag=biomedpro-21"
+    },
+    {
       "id": "bio-09",
       "name": "Electroestimulador Dual TENS / EMS",
       "category": "biomecanica",
@@ -151,6 +190,61 @@
       "techNote": "Eleva la pantalla a la línea ocular reduciendo la carga cervical en sesiones largas de programación, MATLAB o diseño CAD.",
       "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Soporte+Ergonomico",
       "buyUrl": "https://www.amazon.es/s?k=soporte+portatil+aluminio+ergonomico&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-19",
+      "name": "Dinamómetro Digital de Mano (Fuerza de Agarre)",
+      "category": "biomecanica",
+      "tag": "Biomarcador Neuromuscular",
+      "brand": "CAMRY",
+      "price": 25.99,
+      "techNote": "Galga extensiométrica de alta precisión (hasta 90 kg); la fuerza de prensión manual es un indicador clínico validado de salud cardiovascular y longevidad.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Dinamometro+Digital",
+      "buyUrl": "https://www.amazon.es/s?k=dinamometro+digital+mano+fuerza&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-21",
+      "name": "Lámpara de Monitor con Óptica Asimétrica",
+      "category": "biomecanica",
+      "tag": "CRI >95 · Cero Reflejos",
+      "brand": "Xiaomi / BenQ",
+      "price": 39.99,
+      "techNote": "Proyección luminosa asimétrica de 45° que ilumina exclusivamente el escritorio y los apuntes sin incidir en la pantalla ni provocar deslumbramiento.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Lampara+Asimetrica",
+      "buyUrl": "https://www.amazon.es/s?k=lampara+barra+luz+monitor+asimetrica&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-22",
+      "name": "Masajeador Cervical Shiatsu con Calor Infrarrojo",
+      "category": "biomecanica",
+      "tag": "Termoterapia + Vasodilatación",
+      "brand": "Naipo / Renpho",
+      "price": 39.95,
+      "techNote": "Nodos rotatorios bidireccionales combinados con calor infrarrojo (42°C) para aumentar la perfusión sanguínea en trapecio y musculatura suboccipital.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Masajeador+Cervical",
+      "buyUrl": "https://www.amazon.es/s?k=masajeador+cervical+shiatsu+calor&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-23",
+      "name": "Corrector Postural Inteligente con Sensor Inercial",
+      "category": "biomecanica",
+      "tag": "Biofeedback · Columna Cervical",
+      "brand": "Upright / OEM",
+      "price": 26.99,
+      "techNote": "Acelerómetro interno que detecta inclinaciones >25° y emite una vibración sutil para evitar la sobrecarga mecánica cervical ('text neck').",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Sensor+Postural",
+      "buyUrl": "https://www.amazon.es/s?k=corrector+postura+inteligente+vibracion&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-24",
+      "name": "Modelo Anatómico Corazón Humano Cristal 3D + LED",
+      "category": "biomecanica",
+      "tag": "Anatomía · Grabado Láser 3D",
+      "brand": "Science Gift",
+      "price": 19.99,
+      "techNote": "Representación tridimensional de cavidades cardíacas, válvulas y grandes vasos grabada por láser en cristal óptico K9; ideal para escritorio técnico.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Corazon+Anatomico+3D",
+      "buyUrl": "https://www.amazon.es/s?k=corazon+anatomico+cristal+3d+led&tag=biomedpro-21"
     },
     {
       "id": "bio-13",

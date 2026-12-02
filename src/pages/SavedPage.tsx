@@ -32,6 +32,14 @@ const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-14": "/images/amazon/bio-14.png",
   "bio-15": "/images/amazon/bio-15.png",
   "bio-16": "/images/amazon/bio-16.png",
+  "bio-17": "/images/amazon/bio-17.png",
+  "bio-18": "/images/amazon/bio-18.png",
+  "bio-19": "/images/amazon/bio-19.png",
+  "bio-20": "/images/amazon/bio-20.png",
+  "bio-21": "/images/amazon/bio-21.png",
+  "bio-22": "/images/amazon/bio-22.png",
+  "bio-23": "/images/amazon/bio-23.png",
+  "bio-24": "/images/amazon/bio-24.png",
 };
 
 export function SavedPage() {
@@ -105,9 +113,9 @@ export function SavedPage() {
 
             const imageUrl =
               (itemId && AMAZON_ITEM_IMAGES[itemId]) ||
-              matchedCatalog?.imageUrl ||
               firstItem?.imageUrl ||
               entry?.imageUrl ||
+              matchedCatalog?.imageUrl ||
               "/images/hero-biomed.png";
 
             const removeKey = entry?.id ?? itemId ?? String(idx);

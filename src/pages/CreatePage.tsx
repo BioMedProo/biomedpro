@@ -74,7 +74,7 @@ const FAQ_ITEMS = [
 const HERO_IMAGE = "/images/hero-biomed.png";
 const PRECISION_BANNER_IMAGE = "/images/precision-biomed.png";
 
-// 2. LAS 16 IMÁGENES DE PRODUCTOS DE AMAZON (coinciden con bio-01 .. bio-16 de catalog.json)
+// 2. IMÁGENES DE PRODUCTOS DE AMAZON (si no hay archivo local en /images/amazon/, cae al imageUrl del JSON)
 const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-01": "/images/amazon/bio-01.png",
   "bio-02": "/images/amazon/bio-02.png",
@@ -92,6 +92,14 @@ const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-14": "/images/amazon/bio-14.png",
   "bio-15": "/images/amazon/bio-15.png",
   "bio-16": "/images/amazon/bio-16.png",
+  "bio-17": "/images/amazon/bio-17.png",
+  "bio-18": "/images/amazon/bio-18.png",
+  "bio-19": "/images/amazon/bio-19.png",
+  "bio-20": "/images/amazon/bio-20.png",
+  "bio-21": "/images/amazon/bio-21.png",
+  "bio-22": "/images/amazon/bio-22.png",
+  "bio-23": "/images/amazon/bio-23.png",
+  "bio-24": "/images/amazon/bio-24.png",
 };
 
 export function CreatePage() {
@@ -108,9 +116,13 @@ export function CreatePage() {
 
   const filteredItems = useMemo(() => {
     return allItems.filter((item) => {
+      const normalizedItemCat = String(item.category || "").trim().toLowerCase();
+      const normalizedSelectedCat = selectedCategory.trim().toLowerCase();
       const matchCat =
-        selectedCategory === "all" || item.category === selectedCategory;
-      const matchPrice = maxBudget === null || item.price <= maxBudget;
+        normalizedSelectedCat === "all" ||
+        normalizedItemCat === normalizedSelectedCat;
+      const numericPrice = Number(item.price || 0);
+      const matchPrice = maxBudget === null || numericPrice <= maxBudget;
       return matchCat && matchPrice;
     });
   }, [allItems, selectedCategory, maxBudget]);
@@ -312,8 +324,8 @@ export function CreatePage() {
             </span>
             {[
               { label: "Todos", value: null },
-              { label: "< 30 €", value: 30 },
-              { label: "< 60 €", value: 60 },
+              { label: "Menos de 30 €", value: 30 },
+              { label: "Menos de 60 €", value: 60 },
             ].map((b) => (
               <button
                 key={b.label}
