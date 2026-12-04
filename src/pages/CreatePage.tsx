@@ -100,6 +100,20 @@ const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-22": "/images/amazon/bio-22.png",
   "bio-23": "/images/amazon/bio-23.png",
   "bio-24": "/images/amazon/bio-24.png",
+  "bio-25": "/images/amazon/bio-25.png",
+  "bio-26": "/images/amazon/bio-26.png",
+  "bio-27": "/images/amazon/bio-27.png",
+  "bio-28": "/images/amazon/bio-28.png",
+  "bio-29": "/images/amazon/bio-29.png",
+  "bio-30": "/images/amazon/bio-30.png",
+  "bio-31": "/images/amazon/bio-31.png",
+  "bio-32": "/images/amazon/bio-32.png",
+  "bio-33": "/images/amazon/bio-33.png",
+  "bio-34": "/images/amazon/bio-34.png",
+  "bio-35": "/images/amazon/bio-35.png",
+  "bio-36": "/images/amazon/bio-36.png",
+  "bio-37": "/images/amazon/bio-37.png",
+  "bio-38": "/images/amazon/bio-38.png",
 };
 
 export function CreatePage() {

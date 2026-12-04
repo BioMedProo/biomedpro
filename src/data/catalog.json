@@ -148,6 +148,50 @@
       "buyUrl": "https://www.amazon.es/s?k=antifaz+dormir+3d+oscuridad+total&tag=biomedpro-21"
     },
     {
+      "id": "bio-27",
+      "name": "Tapones Auditivos con Filtro Acústico de Alta Fidelidad",
+      "category": "wearables",
+      "tag": "Protección Coclear · Atenuación Plana",
+      "brand": "Loop Experience / Alpine",
+      "price": 24.95,
+      "techNote": "Canal acústico con filtro de malla que atenúa entre 17 y 20 dB de forma uniforme sin distorsionar frecuencias, protegiendo las células ciliadas de la cóclea.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Filtro+Acustico",
+      "buyUrl": "https://www.amazon.es/s?k=tapones+oidos+filtro+acustico+alta+fidelidad&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-31",
+      "name": "Medias de Compresión Graduada (15–20 mmHg)",
+      "category": "wearables",
+      "tag": "Hemodinámica Venosa · Retorno Sanguíneo",
+      "brand": "Physix Gear / Sigvaris",
+      "price": 16.99,
+      "techNote": "Perfil de compresión decreciente desde el tobillo hacia la pantorrilla que optimiza el cierre de las válvulas venosas y previene el estancamiento sanguíneo.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Compresion+Venosa",
+      "buyUrl": "https://www.amazon.es/s?k=medias+compresion+graduada+15+20+mmhg&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-35",
+      "name": "Láminas de Silicona Médica para Cicatrices Quirúrgicas",
+      "category": "wearables",
+      "tag": "Cicatrización · Grado Médico",
+      "brand": "Mepitac / ScarAway",
+      "price": 18.99,
+      "techNote": "Parches reutilizables de gel de silicona que mantienen la oclusión hidratante del estrato córneo y modulan el colágeno tras laparoscopia, cesárea o cirugía.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Silicona+Cicatrices",
+      "buyUrl": "https://www.amazon.es/s?k=laminas+silicona+medica+cicatrices+quirurgicas&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-38",
+      "name": "Espirómetro Incentivador Volumétrico (3 Cámaras)",
+      "category": "wearables",
+      "tag": "Fisioterapia Respiratoria · Alvéolos",
+      "brand": "Gima / Medline",
+      "price": 15.99,
+      "techNote": "Dispositivo de flujo inspiratorio con indicadores de 600, 900 y 1200 cc/s utilizado tras anestesia general y cirugía torácica para prevenir atelectasias pulmonares.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Espirometro+Incentivador",
+      "buyUrl": "https://www.amazon.es/s?k=espirometro+incentivador+respiratorio+3+bolas&tag=biomedpro-21"
+    },
+    {
       "id": "bio-09",
       "name": "Electroestimulador Dual TENS / EMS",
       "category": "biomecanica",
@@ -247,6 +291,94 @@
       "buyUrl": "https://www.amazon.es/s?k=corazon+anatomico+cristal+3d+led&tag=biomedpro-21"
     },
     {
+      "id": "bio-25",
+      "name": "Rodillera Ortopédica con Estabilizadores Laterales y Gel Rotuliano",
+      "category": "biomecanica",
+      "tag": "Biomecánica Articular · Estabilidad LCA",
+      "brand": "Fit Geno / Bauerfeind",
+      "price": 22.99,
+      "techNote": "Varillas flexibles de descarga lateral y anillo de silicona viscoelástica que redistribuye las fuerzas de cizallamiento sobre la rótula y los ligamentos cruzados.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Rodillera+LCA",
+      "buyUrl": "https://www.amazon.es/s?k=rodillera+ortopedica+estabilizadores+laterales+gel+rotuliano&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-26",
+      "name": "Almohada Cervical Ergonómica de Espuma Viscoelástica",
+      "category": "biomecanica",
+      "tag": "Alineación Vertebral · Descarga Discal",
+      "brand": "Elviros / Emma",
+      "price": 34.99,
+      "techNote": "Contorno anatómico de memoria de alta densidad que mantiene la lordosis cervical fisiológica durante el descanso, reduciendo la compresión radicular.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Almohada+Cervical",
+      "buyUrl": "https://www.amazon.es/s?k=almohada+cervical+ergonomica+espuma+viscoelastica&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-28",
+      "name": "Muñequera Férula Palmar Ergonómica (Túnel Carpiano)",
+      "category": "biomecanica",
+      "tag": "Descompresión Nerviosa · Nervio Mediano",
+      "brand": "Mueller / Futuro 3M",
+      "price": 18.90,
+      "techNote": "Pletina palmar de aluminio moldeable que mantiene la articulación radiocarpiana en posición neutra (0°–15°), liberando la presión intratúnel sobre el nervio mediano.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Ferula+Carpiana",
+      "buyUrl": "https://www.amazon.es/s?k=munequera+ferula+palmar+tunel+carpiano&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-29",
+      "name": "Férula de Descarga Dental Termomoldeable (ATM)",
+      "category": "biomecanica",
+      "tag": "Articulación Temporomandibular · Bruxismo",
+      "brand": "ProDental / Sleepright",
+      "price": 19.99,
+      "techNote": "Polímero médico libre de BPA de doble densidad que absorbe las fuerzas oclusales nocturnas del músculo masetero y protege el cartílago de la ATM.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Ferula+Dental+ATM",
+      "buyUrl": "https://www.amazon.es/s?k=ferula+descarga+dental+bruxismo+termomoldeable&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-30",
+      "name": "Manga y Bolsa de Crioterapia Articular Reutilizable",
+      "category": "biomecanica",
+      "tag": "Crioterapia · Control Inflamatorio",
+      "brand": "TheraICE / FlexiKold",
+      "price": 21.95,
+      "techNote": "Gel criogénico de enfriamiento uniforme que induce vasoconstricción local controlada para frenar la cascada inflamatoria y el edema posquirúrgico.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Crioterapia+Articular",
+      "buyUrl": "https://www.amazon.es/s?k=manga+crioterapia+gel+frio+compresion+articular&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-32",
+      "name": "Cojín Ortopédico Coxis de Espuma Viscoelástica en U",
+      "category": "biomecanica",
+      "tag": "Ergonomía Pélvica · Descarga Lumbar",
+      "brand": "Feagar / Bonmedico",
+      "price": 29.99,
+      "techNote": "Recorte posterior en herradura que suspende el coxis sin contacto y redistribuye la carga axial sobre las tuberosidades isquiáticas en sedestación prolongada.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Cojin+Lumbar+U",
+      "buyUrl": "https://www.amazon.es/s?k=cojin+ortopedico+coxis+espuma+viscoelastica+u&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-36",
+      "name": "Faja Abdominal Posoperatoria y Soporte de Hernia",
+      "category": "biomecanica",
+      "tag": "Contención Parietal · Posquirúrgico",
+      "brand": "Orliman / Thuasne",
+      "price": 23.50,
+      "techNote": "Banda de compresión elástica transpirable con refuerzo lumbar y abdominal que reduce la tensión sobre suturas y mallas quirúrgicas tras laparotomía o hernia.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Faja+Posoperatoria",
+      "buyUrl": "https://www.amazon.es/s?k=faja+abdominal+postoperatoria+hernia&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-37",
+      "name": "Cabestrillo Inmovilizador de Hombro Transpirable",
+      "category": "biomecanica",
+      "tag": "Inmovilización Glenohumeral",
+      "brand": "DonJoy / Mueller",
+      "price": 19.90,
+      "techNote": "Soporte de malla ventilada con descarga cervical acolchada que mantiene la articulación en rotación neutra tras artroscopia de manguito rotador o luxación.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Cabestrillo+Hombro",
+      "buyUrl": "https://www.amazon.es/s?k=cabestrillo+inmovilizador+hombro+transpirable&tag=biomedpro-21"
+    },
+    {
       "id": "bio-13",
       "name": "Calculadora Científica Avanzada (Matriz & Cálculo)",
       "category": "estudio",
@@ -289,6 +421,28 @@
       "techNote": "Control PID de temperatura (200°C–480°C) con puntas intercambiables para soldar pines en sensores biomédicos sin dañar los pads.",
       "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Estacion+Soldadura",
       "buyUrl": "https://www.amazon.es/s?k=estacion+soldadura+digital&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-33",
+      "name": "Kit Completo de Práctica de Sutura Quirúrgica",
+      "category": "estudio",
+      "tag": "Cirugía Menor · Simulación",
+      "brand": "MedEdu / OEM",
+      "price": 24.99,
+      "techNote": "Almohadilla de silicona multicapa (epidermis, dermis, tejido adiposo y músculo) con portaagujas Hegar, pinzas Adson, tijeras Iris e hilos estériles.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Kit+Sutura+Quirurgica",
+      "buyUrl": "https://www.amazon.es/s?k=kit+practica+sutura+quirurgica+silicona&tag=biomedpro-21"
+    },
+    {
+      "id": "bio-34",
+      "name": "Set de Instrumental Quirúrgico de Precisión (Acero Inoxidable)",
+      "category": "estudio",
+      "tag": "Disección & Micro-montaje",
+      "brand": "Gima / OEM",
+      "price": 16.95,
+      "techNote": "Pinzas de disección con y sin dientes, pinza mosquito hemostática y tijeras finas autoclavables; ideales para anatomía y manipulación de microelectrónica.",
+      "imageUrl": "https://placehold.co/600x600/F4F6F9/0A192F?text=Instrumental+Quirurgico",
+      "buyUrl": "https://www.amazon.es/s?k=set+instrumental+quirurgico+acero+inoxidable+pinzas&tag=biomedpro-21"
     }
   ]
 }
