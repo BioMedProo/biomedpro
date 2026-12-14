@@ -8,6 +8,7 @@ import {
   Link,
 } from "react-router-dom";
 import { Bookmark, Sparkles } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import { AppProvider, useApp } from "@/context/AppContext";
 import { BottomNav } from "@/components/BottomNav";
 import { InstallBanner } from "@/components/InstallBanner";
@@ -210,6 +211,7 @@ export default function App() {
       <BrowserRouter>
         <Shell />
       </BrowserRouter>
+      <Analytics />
     </AppProvider>
   );
 }
