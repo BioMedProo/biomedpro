@@ -56,6 +56,27 @@ const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-38": "/images/amazon/bio-38.png",
 };
 
+function resolveProductImage(
+  itemId: string | undefined,
+  fallbackUrl?: string
+): string {
+  if (itemId && AMAZON_ITEM_IMAGES[itemId]) {
+    return AMAZON_ITEM_IMAGES[itemId];
+  }
+
+  if (itemId) {
+    const match = /^bio-(\d+)$/.exec(itemId);
+    if (match) {
+      const num = Number(match[1]);
+      if (num >= 39 && num <= 87) {
+        return `/images/amazon/${itemId}.jpg`;
+      }
+    }
+  }
+
+  return fallbackUrl ?? "/images/hero-biomed.png";
+}
+
 export function SavedPage() {
   const { saved, removeSaved, lookDescription } = useApp() as Record<string, any>;
   const savedList = Array.isArray(saved) ? saved : [];
@@ -125,13 +146,13 @@ export function SavedPage() {
             const priceValue = Number(matchedCatalog?.price ?? firstItem?.price ?? 0);
             const buyUrl = matchedCatalog?.buyUrl ?? firstItem?.buyUrl ?? entry?.buyUrl;
 
-            const imageUrl =
-              (itemId && AMAZON_ITEM_IMAGES[itemId]) ||
-              firstItem?.imageUrl ||
-              entry?.imageUrl ||
-              matchedCatalog?.imageUrl ||
+            const fallbackUrl =
+              matchedCatalog?.imageUrl ??
+              firstItem?.imageUrl ??
+              entry?.imageUrl ??
               "/images/hero-biomed.png";
 
+            const imageUrl = resolveProductImage(itemId, fallbackUrl);
             const removeKey = entry?.id ?? itemId ?? String(idx);
 
             return (
@@ -144,6 +165,12 @@ export function SavedPage() {
                     <img
                       src={imageUrl}
                       alt={title}
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (fallbackUrl && img.src !== fallbackUrl) {
+                          img.src = fallbackUrl;
+                        }
+                      }}
                       className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                     />
                     <span className="absolute left-3 top-3 bg-[#0A192F] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-white">
