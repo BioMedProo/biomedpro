@@ -74,7 +74,7 @@ const FAQ_ITEMS = [
 const HERO_IMAGE = "/images/hero-biomed.png";
 const PRECISION_BANNER_IMAGE = "/images/precision-biomed.png";
 
-// 2. IMÁGENES DE PRODUCTOS DE AMAZON (si no hay archivo local en /images/amazon/, cae al imageUrl del JSON)
+// 2. IMÁGENES DE PRODUCTOS DE AMAZON (bio-01..bio-38 en .png; bio-39..bio-87 resueltos en .jpg)
 const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-01": "/images/amazon/bio-01.png",
   "bio-02": "/images/amazon/bio-02.png",
@@ -116,6 +116,22 @@ const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-38": "/images/amazon/bio-38.png",
 };
 
+function resolveProductImage(item: BioItem): string {
+  if (AMAZON_ITEM_IMAGES[item.id]) {
+    return AMAZON_ITEM_IMAGES[item.id];
+  }
+
+  const match = /^bio-(\d+)$/.exec(item.id);
+  if (match) {
+    const num = Number(match[1]);
+    if (num >= 39 && num <= 87) {
+      return `/images/amazon/${item.id}.jpg`;
+    }
+  }
+
+  return item.imageUrl ?? "";
+}
+
 export function CreatePage() {
   const { saved, toggleSave } = useApp();
   const rawCatalog = (catalogData as any)?.default ?? catalogData;
@@ -152,7 +168,7 @@ export function CreatePage() {
   };
 
   const handleSaveItem = (item: BioItem) => {
-    const resolvedImage = AMAZON_ITEM_IMAGES[item.id] ?? item.imageUrl;
+    const resolvedImage = resolveProductImage(item);
     const enrichedItem = { ...item, imageUrl: resolvedImage };
 
     toggleSave({
@@ -380,7 +396,7 @@ export function CreatePage() {
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {filteredItems.map((item, idx) => {
             const isSaved = isItemSaved(item.id);
-            const productImage = AMAZON_ITEM_IMAGES[item.id] ?? item.imageUrl;
+            const productImage = resolveProductImage(item);
             return (
               <article
                 key={`${selectedCategory}-${maxBudget}-${item.id}`}
@@ -392,6 +408,12 @@ export function CreatePage() {
                     <img
                       src={productImage}
                       alt={item.name}
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (item.imageUrl && img.src !== item.imageUrl) {
+                          img.src = item.imageUrl;
+                        }
+                      }}
                       className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-110"
                       loading="lazy"
                     />
