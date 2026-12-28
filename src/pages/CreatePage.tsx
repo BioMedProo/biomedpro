@@ -74,6 +74,9 @@ const FAQ_ITEMS = [
 const HERO_IMAGE = "/images/hero-biomed.png";
 const PRECISION_BANNER_IMAGE = "/images/precision-biomed.png";
 
+// ID del producto destacado del último Short (cámbialo desde GitHub)
+const FEATURED_ITEM_ID = "bio-81";
+
 // 2. IMÁGENES DE PRODUCTOS DE AMAZON (bio-01..bio-38 en .png; bio-39..bio-87 resueltos en .jpg)
 const AMAZON_ITEM_IMAGES: Record<string, string> = {
   "bio-01": "/images/amazon/bio-01.png",
@@ -143,6 +146,11 @@ export function CreatePage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [maxBudget, setMaxBudget] = useState<number | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  const featuredItem = useMemo(() => {
+    if (!FEATURED_ITEM_ID) return null;
+    return allItems.find((item) => item.id === FEATURED_ITEM_ID) ?? null;
+  }, [allItems]);
 
   const filteredItems = useMemo(() => {
     return allItems.filter((item) => {
@@ -281,6 +289,68 @@ export function CreatePage() {
           </div>
         </div>
       </section>
+
+      {/* 2B. ARTÍCULO DESTACADO (CAMBIABLE DESDE GITHUB) */}
+      {featuredItem && (
+        <section className="border-b border-[#0A192F]/15 bg-[#0A192F] px-4 py-8 text-white sm:px-8">
+          <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+              <div className="h-24 w-24 shrink-0 overflow-hidden border border-white/20 bg-white p-2">
+                <img
+                  src={resolveProductImage(featuredItem) || featuredItem.imageUrl || ""}
+                  alt={featuredItem.name}
+                  className="h-full w-full object-contain"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <span className="inline-block bg-[#1D4ED8] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white">
+                  Visto en el último vídeo
+                </span>
+                <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70">
+                  {featuredItem.brand} · Ref. aprox.{" "}
+                  {Number(featuredItem.price || 0).toFixed(2)} €
+                </div>
+                <h2 className="font-display text-xl font-bold uppercase tracking-tight sm:text-2xl">
+                  {featuredItem.name}
+                </h2>
+                <p className="max-w-2xl text-xs leading-relaxed text-white/80 sm:text-sm">
+                  {featuredItem.techNote}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => handleSaveItem(featuredItem)}
+                title="Guardar en mi lista"
+                className={`flex h-11 w-11 items-center justify-center border transition-all duration-200 active:scale-90 ${
+                  isItemSaved(featuredItem.id)
+                    ? "border-[#1D4ED8] bg-[#1D4ED8] text-white"
+                    : "border-white/25 bg-white/5 text-white hover:border-white"
+                }`}
+              >
+                {isItemSaved(featuredItem.id) ? (
+                  <Check className="h-4 w-4" />
+                ) : (
+                  <Bookmark className="h-4 w-4" />
+                )}
+              </button>
+
+              <a
+                href={featuredItem.buyUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="inline-flex h-11 items-center gap-2 bg-white px-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#0A192F] transition-all duration-200 hover:bg-[#1D4ED8] hover:text-white active:scale-95"
+              >
+                Ver en Amazon
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* 3. TRES ÁREAS / PILARES */}
       <section
