@@ -199,7 +199,7 @@ export function CreatePage() {
   return (
     <div className="w-full">
       {/* 1. HERO TÉCNICO EN BLANCO Y AZUL MARINO */}
-      <section className="relative overflow-hidden bg-white px-4 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16">
+      <section className="relative overflow-hidden bg-white px-4 pt-8 pb-10 sm:px-8 sm:pt-12 sm:pb-14">
         <div className="mx-auto max-w-7xl">
           <div className="animate-fade-up flex flex-wrap items-center justify-between gap-4">
             <p className="max-w-[220px] text-[11px] font-semibold uppercase leading-snug tracking-[0.2em] text-[#0A192F]/80">
@@ -253,6 +253,71 @@ export function CreatePage() {
               Hardware, wearables y equipamiento validado con criterio de ingeniería biomédica.
             </p>
           </div>
+
+          {/* ARTÍCULO DESTACADO JUSTO BAJO LOS BOTONES DEL HERO */}
+          {featuredItem && (
+            <div className="animate-fade-up animate-delay-300 mt-7 overflow-hidden border border-[#0A192F] bg-[#0A192F] text-white shadow-[0_18px_40px_-15px_rgba(10,25,47,0.35)]">
+              <div className="grid grid-cols-1 items-center lg:grid-cols-12">
+                <div className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-white p-5 sm:aspect-auto sm:h-64 lg:col-span-5 lg:h-full lg:min-h-[260px]">
+                  <img
+                    src={resolveProductImage(featuredItem) || featuredItem.imageUrl || ""}
+                    alt={featuredItem.name}
+                    className="h-full w-full object-contain transition-transform duration-500 hover:scale-105"
+                  />
+                  <span className="absolute left-3 top-3 bg-[#1D4ED8] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-white shadow-sm">
+                    Visto en el último vídeo
+                  </span>
+                </div>
+
+                <div className="flex flex-col justify-between gap-5 p-5 sm:p-7 lg:col-span-7">
+                  <div className="space-y-2">
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/75">
+                      <span>{featuredItem.brand}</span>
+                      <span>·</span>
+                      <span className="text-white">
+                        Ref. aprox. {Number(featuredItem.price || 0).toFixed(2)} €
+                      </span>
+                    </div>
+                    <h2 className="font-display text-2xl font-bold uppercase leading-tight tracking-tight sm:text-3xl">
+                      {featuredItem.name}
+                    </h2>
+                    <p className="max-w-2xl text-xs leading-relaxed text-white/80 sm:text-sm">
+                      {featuredItem.techNote}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href={featuredItem.buyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer nofollow"
+                      className="inline-flex h-12 flex-1 items-center justify-center gap-2 bg-white px-6 text-xs font-bold uppercase tracking-[0.18em] text-[#0A192F] transition-all duration-200 hover:bg-[#1D4ED8] hover:text-white active:scale-95 sm:flex-initial"
+                    >
+                      Ver en Amazon
+                      <ExternalLink className="h-4 w-4" />
+                    </a>
+
+                    <button
+                      type="button"
+                      onClick={() => handleSaveItem(featuredItem)}
+                      title="Guardar en mi lista"
+                      className={`flex h-12 w-12 items-center justify-center border transition-all duration-200 active:scale-90 ${
+                        isItemSaved(featuredItem.id)
+                          ? "border-[#1D4ED8] bg-[#1D4ED8] text-white"
+                          : "border-white/25 bg-white/5 text-white hover:border-white"
+                      }`}
+                    >
+                      {isItemSaved(featuredItem.id) ? (
+                        <Check className="h-4 w-4" />
+                      ) : (
+                        <Bookmark className="h-4 w-4" />
+                      )}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -289,68 +354,6 @@ export function CreatePage() {
           </div>
         </div>
       </section>
-
-      {/* 2B. ARTÍCULO DESTACADO (CAMBIABLE DESDE GITHUB) */}
-      {featuredItem && (
-        <section className="border-b border-[#0A192F]/15 bg-[#0A192F] px-4 py-8 text-white sm:px-8">
-          <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-            <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-              <div className="h-24 w-24 shrink-0 overflow-hidden border border-white/20 bg-white p-2">
-                <img
-                  src={resolveProductImage(featuredItem) || featuredItem.imageUrl || ""}
-                  alt={featuredItem.name}
-                  className="h-full w-full object-contain"
-                />
-              </div>
-
-              <div className="space-y-1.5">
-                <span className="inline-block bg-[#1D4ED8] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white">
-                  Visto en el último vídeo
-                </span>
-                <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70">
-                  {featuredItem.brand} · Ref. aprox.{" "}
-                  {Number(featuredItem.price || 0).toFixed(2)} €
-                </div>
-                <h2 className="font-display text-xl font-bold uppercase tracking-tight sm:text-2xl">
-                  {featuredItem.name}
-                </h2>
-                <p className="max-w-2xl text-xs leading-relaxed text-white/80 sm:text-sm">
-                  {featuredItem.techNote}
-                </p>
-              </div>
-            </div>
-
-            <div className="flex shrink-0 items-center gap-2.5">
-              <button
-                type="button"
-                onClick={() => handleSaveItem(featuredItem)}
-                title="Guardar en mi lista"
-                className={`flex h-11 w-11 items-center justify-center border transition-all duration-200 active:scale-90 ${
-                  isItemSaved(featuredItem.id)
-                    ? "border-[#1D4ED8] bg-[#1D4ED8] text-white"
-                    : "border-white/25 bg-white/5 text-white hover:border-white"
-                }`}
-              >
-                {isItemSaved(featuredItem.id) ? (
-                  <Check className="h-4 w-4" />
-                ) : (
-                  <Bookmark className="h-4 w-4" />
-                )}
-              </button>
-
-              <a
-                href={featuredItem.buyUrl}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="inline-flex h-11 items-center gap-2 bg-white px-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#0A192F] transition-all duration-200 hover:bg-[#1D4ED8] hover:text-white active:scale-95"
-              >
-                Ver en Amazon
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* 3. TRES ÁREAS / PILARES */}
       <section
